@@ -19,12 +19,12 @@
 
     <div class="live-stats-row">
       <span class="live-stat">
-        <b>{{ translate("帧数", "Frames") }}</b
-        ><i>{{ frameCount }}</i>
+        <b>{{ translate("帧数", "Frames") }}</b><i>{{ frameCount }}</i>
       </span>
       <span class="live-stat">
-        <b>{{ translate("实时流", "Realtime") }}</b
-        ><i>{{ formatBytes(realtimeChunkBytes) }}</i>
+        <b>{{ translate("实时流", "Realtime") }}</b><i>{{
+          formatBytes(realtimeChunkBytes)
+        }}</i>
       </span>
       <span class="live-stat">
         <b>ASR</b><i>{{ formatBytes(asrChunkBytes) }}</i>
